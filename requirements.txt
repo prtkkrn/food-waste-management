@@ -1,0 +1,24 @@
+# Core
+pandas
+numpy
+tqdm
+
+# Visualization
+matplotlib
+seaborn
+missingno
+
+# SQL
+sqlite-utils
+SQLAlchemy
+
+# Machine Learning / Analysis
+scikit-learn
+imblearn
+
+# App
+streamlit
+
+# Optional Helpers
+jupyter
+notebook

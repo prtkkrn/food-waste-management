@@ -1,0 +1,625 @@
+City,n_listings,total_qty
+South Kathryn,6,179
+New Carol,6,167
+Jimmyberg,5,150
+Perezport,5,123
+East Angela,5,90
+Jonathanstad,4,169
+North Keith,4,158
+Lake Andrewmouth,4,142
+Lake Travis,4,140
+South Christopherborough,4,137
+Port Patrick,4,127
+New Amanda,4,119
+North Kevinhaven,4,115
+South Thomasville,4,111
+Manningshire,4,106
+East Heatherport,4,104
+West Whitneymouth,4,99
+North Ianbury,4,97
+Frederickside,4,91
+East Stephanie,4,88
+Davidville,4,73
+West Kevin,4,59
+Bentleyburgh,3,123
+Bradleyport,3,120
+Jonathanhaven,3,116
+Pamelaberg,3,116
+East Craig,3,115
+Lake Christopherburgh,3,114
+Port Connie,3,113
+Hollyhaven,3,110
+Anneville,3,106
+Heatherview,3,104
+Lake Regina,3,102
+East Terrancemouth,3,101
+Leslieville,3,101
+East Andrea,3,99
+Gardnerfort,3,99
+East Andrewland,3,98
+Michaelport,3,98
+Thomasville,3,97
+West Sharonview,3,97
+East Robert,3,96
+Lake Karenfurt,3,96
+Mendezmouth,3,96
+North Sherrimouth,3,96
+Donnaborough,3,95
+Phillipsfort,3,94
+South Jerryside,3,94
+Brittanyside,3,93
+East Melissa,3,92
+Allenton,3,90
+Port Melanie,3,90
+Jamesfurt,3,89
+East John,3,88
+Paulmouth,3,88
+West Adam,3,87
+Zimmermanville,3,84
+Madisonfort,3,82
+South Bryan,3,82
+Williamsonmouth,3,81
+Port Robin,3,79
+North Julieburgh,3,77
+Watsonstad,3,76
+East Elizabethberg,3,73
+Markport,3,73
+Lindseybury,3,71
+Pereztown,3,66
+North Lindseychester,3,65
+Lake Amymouth,3,64
+Marymouth,3,64
+West Juliabury,3,64
+Penabury,3,63
+Castilloport,3,62
+Coleburgh,3,62
+Timothychester,3,61
+New John,3,59
+West Lauraborough,3,59
+Carolchester,3,55
+Lake Justin,3,55
+East Austin,3,53
+New Denise,3,50
+Laurietown,3,49
+Cisnerostown,3,48
+East Sandratown,3,48
+Clarkberg,3,44
+Devinmouth,3,44
+Maxwellburgh,3,43
+North Amanda,3,43
+South Lisaberg,3,41
+New Curtis,3,40
+Jordanborough,3,36
+North Mike,3,29
+Russellfurt,2,96
+Medinatown,2,94
+New Calebberg,2,93
+East Garyton,2,92
+Valentineside,2,92
+Jordanhaven,2,88
+Lake Kendramouth,2,87
+South Danielle,2,87
+East Ashleyshire,2,86
+North Stevenbury,2,86
+Carlbury,2,80
+North Nicholas,2,80
+Jessicaland,2,79
+Leeburgh,2,79
+New Bobbytown,2,79
+Herbertbury,2,78
+Johnsonborough,2,78
+Lake Jamestown,2,78
+Moralesside,2,78
+New Jessica,2,78
+Port David,2,78
+Michaelton,2,75
+North Douglasfurt,2,75
+Ruizmouth,2,75
+North Charlesside,2,74
+Solisburgh,2,74
+South Alicia,2,74
+North Ebony,2,73
+Sharonton,2,73
+East Brittanyland,2,72
+South Kellyberg,2,72
+North Tom,2,70
+West Robert,2,70
+Thorntonbury,2,69
+Wadeville,2,69
+Jefferyside,2,68
+Maysside,2,68
+Muellermouth,2,68
+New Richard,2,68
+Samanthabury,2,68
+Bartonborough,2,67
+West James,2,66
+Brandyberg,2,65
+Jeffreybury,2,65
+Lake Lorrainefort,2,65
+North Destiny,2,65
+Blaketown,2,64
+Lake Rachael,2,64
+Louismouth,2,64
+Port Michael,2,64
+Walterborough,2,64
+Harrishaven,2,63
+North Garybury,2,63
+Padillatown,2,63
+Kylehaven,2,62
+Port Melissa,2,62
+Priceland,2,62
+Villastad,2,62
+East Angelafort,2,60
+North Kennethshire,2,60
+Jamesport,2,59
+Jeffreyshire,2,59
+Lake Jason,2,59
+Port Eric,2,58
+Lake Michaelfurt,2,57
+Stevenchester,2,57
+West Hunter,2,57
+Mortonfort,2,56
+New Evanport,2,56
+Sandrastad,2,56
+Lake Diane,2,55
+West Miaside,2,55
+Davidborough,2,54
+East Candace,2,53
+East Sheena,2,53
+Maynardstad,2,53
+Amberton,2,52
+Brittanyland,2,52
+East Anthony,2,52
+Jasonmouth,2,52
+Port Peter,2,52
+Gaineschester,2,51
+Lake Stephen,2,51
+North Aaron,2,51
+North Katelynland,2,50
+West Dawn,2,50
+Andreaborough,2,49
+Lake Mistyton,2,48
+Snyderton,2,48
+Zimmermanton,2,48
+Colemanton,2,47
+Darrylchester,2,47
+Murrayborough,2,47
+Belindaville,2,46
+Toddberg,2,46
+South Stefanietown,2,45
+West Danielborough,2,45
+Lake Michael,2,44
+Rodriguezview,2,44
+South Edwardtown,2,44
+East Jacobchester,2,42
+Jasonstad,2,42
+Joneshaven,2,42
+Port Andrea,2,42
+West Brandon,2,42
+Westmouth,2,42
+Lewisberg,2,41
+Gutierrezshire,2,40
+Marcstad,2,40
+South Andrewport,2,40
+South Michaelberg,2,40
+North William,2,39
+Brookeland,2,38
+East Tammy,2,38
+Jonathanmouth,2,38
+Basstown,2,37
+Bellport,2,37
+East Aaron,2,37
+Port Richardshire,2,35
+Strongmouth,2,34
+Williamsmouth,2,34
+East Edwinburgh,2,33
+North James,2,33
+Shortfurt,2,33
+Smithfort,2,33
+Lake Benjamin,2,31
+North Lauren,2,31
+South Bradleyburgh,2,31
+East Lisa,2,30
+Millerview,2,30
+West Corey,2,30
+Francisshire,2,29
+New Joel,2,29
+Chelseyfort,2,28
+Port Victoria,2,28
+Lindseyland,2,27
+Williamsfort,2,27
+Phillipsmouth,2,26
+Port Jeffrey,2,26
+Port Lisamouth,2,25
+Lake Christophermouth,2,24
+Garciatown,2,23
+New Rodneyville,2,23
+Torresshire,2,22
+Woodport,2,22
+Lake Donna,2,21
+Sarahland,2,21
+East Richardside,2,19
+Manuelhaven,2,19
+Kellytown,2,18
+Erikatown,2,16
+Lake April,2,14
+Port Bryce,2,14
+West Samuelfurt,2,14
+New Jacob,2,13
+North Chase,2,13
+South Tiffanyfort,2,13
+Youngchester,2,12
+Brittanyville,2,10
+Cameronside,2,10
+Lake Alicia,2,8
+New Travisshire,2,8
+North Gary,2,7
+Bairdfort,1,50
+Brownchester,1,50
+Lesterstad,1,50
+New Thomasmouth,1,50
+North Michelle,1,50
+Sheilaburgh,1,50
+Shirleyland,1,50
+South Michellechester,1,50
+Spenceland,1,50
+Charlesmouth,1,49
+Crystalborough,1,49
+East Samantha,1,49
+East Sonyaport,1,49
+Hawkinsmouth,1,49
+Huberstad,1,49
+Jeremiahfort,1,49
+New Rachel,1,49
+East Phillipton,1,48
+Elliottberg,1,48
+Josephburgh,1,48
+Mooneybury,1,48
+Roystad,1,48
+South Justinborough,1,48
+West Melissastad,1,48
+Brendantown,1,47
+East Rossside,1,47
+Madelinechester,1,47
+Mcclainfurt,1,47
+New Zachary,1,47
+Port Carrie,1,47
+Port Erin,1,47
+Raybury,1,47
+Reyesshire,1,47
+West Vanessafort,1,47
+Brownshire,1,46
+East Roberthaven,1,46
+Marthaside,1,46
+Mooremouth,1,46
+Port Markview,1,46
+South Randy,1,46
+East Lindsayville,1,45
+Janetborough,1,45
+Lake Maria,1,45
+North Joseph,1,45
+Roachhaven,1,45
+Vazquezshire,1,45
+Ashleyhaven,1,44
+Browntown,1,44
+Joseville,1,44
+New Leslieport,1,44
+North Crystal,1,44
+Patrickmouth,1,44
+Christopherton,1,43
+Lisamouth,1,43
+North Kylestad,1,43
+North Mariahchester,1,43
+Saraburgh,1,43
+South Kellyville,1,43
+East Elizabeth,1,42
+Kevinfort,1,42
+North Brendaborough,1,42
+North Ryan,1,42
+Port Gregton,1,42
+South Crystalberg,1,42
+Valdezborough,1,42
+Walterton,1,42
+West Dannyland,1,42
+Morriston,1,41
+Port Emily,1,41
+West Kelli,1,41
+Williamland,1,41
+Cordovaborough,1,40
+East Meganfort,1,40
+North Edwinchester,1,40
+Port Timothystad,1,40
+South Davidside,1,40
+Alexanderchester,1,39
+Chelseaside,1,39
+Christinamouth,1,39
+Cunninghambury,1,39
+Deborahland,1,39
+Heathermouth,1,39
+Lake Traceyburgh,1,39
+South Richardhaven,1,39
+West Cherylfort,1,39
+North Brentbury,1,38
+North Brooke,1,38
+North Susan,1,38
+Port Leahfurt,1,38
+South Anne,1,38
+West Aliciabury,1,38
+West Amandafurt,1,38
+West Karen,1,38
+Meganshire,1,37
+New Dawnborough,1,37
+Rogersmouth,1,37
+South Karen,1,37
+Steveport,1,37
+Toddstad,1,37
+Anthonyborough,1,36
+New Daniel,1,36
+New Ginaborough,1,36
+Nicoletown,1,36
+North Caitlin,1,36
+Port Matthew,1,36
+Davidland,1,35
+Gibsonfort,1,35
+Linchester,1,35
+New Aaronberg,1,35
+New Michelle,1,35
+New Tiffanystad,1,35
+Port Dianaberg,1,35
+Port Karen,1,35
+Port Marcland,1,35
+Randallchester,1,35
+South Nicole,1,35
+Adambury,1,34
+Cannonside,1,34
+Carlborough,1,34
+Christinaland,1,34
+Longland,1,34
+North Catherine,1,34
+Port Dustin,1,34
+Scottchester,1,34
+Villaborough,1,34
+Amandashire,1,33
+Andrewsmouth,1,33
+East Kimberly,1,33
+East Michelle,1,33
+Floresville,1,33
+Fowlerbury,1,33
+Henrychester,1,33
+Johnsonside,1,33
+Moseshaven,1,33
+North Ashley,1,33
+North Mary,1,33
+Port Emilyburgh,1,33
+West Catherine,1,33
+Batesstad,1,32
+Johnstonhaven,1,32
+Lake Vanessa,1,32
+Martinville,1,32
+New Matthew,1,32
+Port Kevinburgh,1,32
+Port Lance,1,32
+Taylorchester,1,32
+Wilsonview,1,32
+Chambersfort,1,31
+Ginaview,1,31
+Lake Vanessaland,1,31
+North Sharonburgh,1,31
+Ramseyfort,1,31
+Yatesside,1,31
+Anthonyshire,1,30
+Meghanfurt,1,30
+Morganhaven,1,30
+North Jamesberg,1,30
+Nolanmouth,1,29
+North Tracy,1,29
+Port Aaron,1,29
+Port Anita,1,29
+Port Jacob,1,29
+Brownberg,1,28
+Derekport,1,28
+Mikaylachester,1,28
+New Douglas,1,28
+South Allisonburgh,1,28
+Stephanieberg,1,28
+West Michael,1,28
+Deckermouth,1,27
+East Cynthia,1,27
+Jennifertown,1,27
+Lake George,1,27
+North Katherineshire,1,27
+Port Kendraborough,1,27
+South Robert,1,27
+West Tinamouth,1,27
+Aprilberg,1,26
+Harrisonbury,1,26
+Jasmineberg,1,26
+Johnton,1,26
+Port Donnaton,1,26
+West Samantha,1,26
+East Emilyburgh,1,25
+Jonestown,1,25
+Lake Coryhaven,1,25
+Mooreview,1,25
+New Erica,1,25
+Port Michaelshire,1,25
+South Charles,1,25
+South Jeffreyburgh,1,25
+Collinsmouth,1,24
+Lake Jasmin,1,24
+North Sharonberg,1,24
+Salinasville,1,24
+Garciamouth,1,23
+Lake Kari,1,23
+New Baileyfort,1,23
+Port Heidiland,1,23
+South Jacobport,1,23
+South Jessicachester,1,23
+Taylormouth,1,23
+Andersonmouth,1,22
+Bonillahaven,1,22
+Christopherstad,1,22
+Kentland,1,22
+Lake Kristentown,1,22
+New Robertstad,1,22
+Pearsonchester,1,22
+Reidland,1,22
+West Kara,1,22
+East Nicholasbury,1,21
+East Timothy,1,21
+Edwardsbury,1,21
+Lake Raymondton,1,21
+Port Andre,1,21
+Port Ronaldshire,1,21
+Riceshire,1,21
+Tinamouth,1,21
+West Omarside,1,21
+Westbury,1,21
+Williamview,1,21
+East Shanestad,1,20
+Jenniferville,1,20
+Lake Cathy,1,20
+Lake Joseph,1,20
+Matthewbury,1,20
+North Elizabeth,1,20
+Sheenashire,1,20
+Tyronebury,1,20
+New Lisa,1,19
+Port Robertport,1,19
+Port Staceymouth,1,19
+West Adammouth,1,19
+West Larry,1,19
+West Stevenport,1,19
+Allenborough,1,18
+Callahanside,1,18
+Charlesview,1,18
+Davisview,1,18
+East Sandra,1,18
+Lake Tamara,1,18
+New Jamesburgh,1,18
+Patrickfort,1,18
+East Amyfurt,1,17
+Garciaside,1,17
+Katherinefurt,1,17
+Lake Jessicamouth,1,17
+Lake Latasha,1,17
+Petersonburgh,1,17
+Rebeccaburgh,1,17
+Samueltown,1,17
+West Matthew,1,17
+Garzaville,1,16
+New Ninashire,1,16
+Ramosville,1,16
+Richchester,1,16
+Rodriguezfurt,1,16
+Tammyside,1,16
+Benjaminstad,1,15
+East Courtneymouth,1,15
+East Williamshire,1,15
+Jasonland,1,15
+North Lisaland,1,15
+North Steven,1,15
+Salastown,1,15
+South Russelltown,1,15
+Garciaport,1,14
+Grahamside,1,14
+Latoyaberg,1,14
+North Melanie,1,14
+Perkinsbury,1,14
+Robertshire,1,14
+Smithmouth,1,14
+South Kevinhaven,1,14
+South Richard,1,14
+Sylviabury,1,14
+Christinetown,1,13
+Lake Ryanbury,1,13
+North Carolfurt,1,13
+North Katelyn,1,13
+Walkerfurt,1,13
+Wheelermouth,1,13
+East Deborah,1,12
+Johnport,1,12
+West Billborough,1,12
+Annahaven,1,11
+Lake James,1,11
+Lake Theresa,1,11
+Michaelview,1,11
+New Larry,1,11
+Port Troychester,1,11
+Weberfurt,1,11
+West Anthonymouth,1,11
+Bentonfurt,1,10
+Lewishaven,1,10
+New Connorfort,1,10
+Port Davidshire,1,10
+Port Lesliebury,1,10
+Brittanyport,1,9
+Davidport,1,9
+Hestermouth,1,9
+Lake Deborah,1,9
+Lake Richardhaven,1,9
+South Tylerstad,1,9
+Watsonton,1,9
+East Bernard,1,8
+East Kevin,1,8
+East Lori,1,8
+Port Daniellechester,1,8
+Port Rubenville,1,8
+South Nicholasville,1,8
+Steeleport,1,8
+Boylechester,1,7
+Joshuastad,1,7
+Keithburgh,1,7
+Lake Lauraton,1,7
+Mitchellmouth,1,7
+New Ricky,1,7
+South William,1,7
+West Lisamouth,1,7
+Connieside,1,6
+East Emily,1,6
+Lake Nathan,1,6
+Marissaville,1,6
+New Billy,1,6
+New Hannah,1,6
+South Donald,1,6
+South Jillshire,1,6
+Deborahfurt,1,5
+East Laurashire,1,5
+Jeffreyport,1,5
+Lake Jeffreytown,1,5
+Lake Shelby,1,5
+Lopezport,1,5
+North Nathan,1,5
+Richardsonhaven,1,5
+Timothyview,1,5
+Wilsonport,1,5
+Brianside,1,4
+Carrport,1,4
+Danachester,1,4
+East Deniseborough,1,4
+Justinhaven,1,4
+Lake Heather,1,4
+North Victoriastad,1,4
+Port Amandamouth,1,4
+South Johnshire,1,4
+West Melissa,1,4
+Anthonyhaven,1,3
+Anthonyton,1,3
+East Johnburgh,1,3
+Heatherside,1,3
+Olsenstad,1,3
+Port Marissachester,1,3
+South Marthahaven,1,3
+Andersonville,1,2
+East Christophertown,1,2
+Evansmouth,1,2
+New Michaelmouth,1,2
+Port Tanyaburgh,1,2
+South Brenda,1,2
+South Douglashaven,1,2
+Tamaraside,1,2
+West Lucasville,1,2
+Lake Anthonyport,1,1
+New Hollyfurt,1,1
+New Monicaside,1,1
+Velazquezview,1,1
